@@ -1,0 +1,29 @@
+{
+  "name": "flipcoin-smart-contract",
+  "version": "1.0.0",
+  "description": "Solana coin flip game smart contract with tiebreaker system",
+  "main": "index.js",
+  "scripts": {
+    "build": "anchor build",
+    "deploy:devnet": "anchor deploy --provider.cluster devnet",
+    "deploy:mainnet": "anchor deploy --provider.cluster mainnet",
+    "test": "anchor test",
+    "generate-idl": "anchor idl init --filepath target/idl/coin_flipper.json",
+    "pre-deploy": "anchor build && anchor keys list"
+  },
+  "keywords": [
+    "solana",
+    "anchor",
+    "blockchain",
+    "game",
+    "coin-flip"
+  ],
+  "author": "john-dali",
+  "license": "MIT",
+  "devDependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@solana/web3.js": "^1.91.4",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

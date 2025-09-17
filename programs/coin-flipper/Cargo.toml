@@ -1,0 +1,19 @@
+[package]
+name = "coin-flipper"
+version = "0.1.0"
+description = "Solana coin flip game with tiebreaker system - no more draws!"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "coin_flipper"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.30.0"

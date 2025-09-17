@@ -1,0 +1,24 @@
+[features]
+resolution = "2"
+skip-lint = false
+
+[programs.localnet]
+coin_flipper = "4pV1nUjCdfTdxFVN2RckwJ763XZJAnGukVrHxs25f7mM"
+
+[programs.devnet]
+coin_flipper = "4pV1nUjCdfTdxFVN2RckwJ763XZJAnGukVrHxs25f7mM"
+
+[programs.mainnet]
+coin_flipper = "4pV1nUjCdfTdxFVN2RckwJ763XZJAnGukVrHxs25f7mM"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+
+[toolchain]
